@@ -1,3 +1,6 @@
 packages:
   - studio
   - astro-app
+
+onlyBuiltDependencies:
+  - esbuild
